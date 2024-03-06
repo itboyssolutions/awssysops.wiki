@@ -26,3 +26,5 @@ When you want control over the placement of your Ec2 instance on hardware of AWS
              * Up to 100 of Ec2 instances  with this setup. 
              * Get benefits of both of the placement groups. 
              * Using metadata, can get partition information.  
+
+Show Demo on UI
