@@ -18,10 +18,11 @@ When you want control over the placement of your Ec2 instance on hardware of AWS
            Use case : 
               Applications that needs very high  availability.
  
-  Partition Placement Group - Similar to spread - 
-             We can create partitions in it.
-             7 Partitions can be created in 1 Az
-             1 partition can have many ec2 instances
-             Up to 100 of Ec2 instances  with this setup. 
-             Get benefits of both of the placement groups. 
-             Using metadata, can get partition information.  
+  Partition Placement Group - Similar to spread
+           pros: 
+             * We can create partitions in it.
+*              7 Partitions can be created in 1 Az
+*              1 partition can have many ec2 instances
+*              Up to 100 of Ec2 instances  with this setup. 
+*              Get benefits of both of the placement groups. 
+*              Using metadata, can get partition information.  
