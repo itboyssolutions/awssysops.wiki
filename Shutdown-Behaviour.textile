@@ -1,0 +1,11 @@
+Stop
+Terminate
+Termination protection
+
+Select Shutdown behavior - Terminate 
+Select Termination protection enabled
+Now try to delete from on UI:
+                             It won't be able to delete you Ec2
+                             Try shutdown command from the instance CLI - able to delete
+
+ 
