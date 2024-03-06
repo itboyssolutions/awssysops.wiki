@@ -2,3 +2,4 @@
  &nbsp; &nbsp; Please follow pages from the right in the same order. <br>
  &nbsp; &nbsp; Happy Learning. 
 
+Next blog - [Creating Ec2 Instance & changing Instance Type ](https://github.com/itboyssolutions/awssysops/wiki/Creating-an-Ec2-and-changing-it's-instance-type.)
