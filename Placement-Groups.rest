@@ -29,4 +29,4 @@ When you want control over the placement of your Ec2 instance on hardware of AWS
 
 Show Demo on UI
 
-Next blog -(https://github.com/itboyssolutions/awssysops/wiki/Shutdown-Behaviour)
+Next blog Shutdown Behavior -(https://github.com/itboyssolutions/awssysops/wiki/Shutdown-Behaviour)
