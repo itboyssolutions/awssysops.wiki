@@ -6,4 +6,6 @@ Welcome to the IT boys.
 4. How to change instance type
 5. verify.
 
+Next blog - [Placement Groups](https://github.com/itboyssolutions/awssysops/wiki/Placement-Groups)
+
 
