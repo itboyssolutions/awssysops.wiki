@@ -1,4 +1,4 @@
-# ShutDown behavior 
+
 Stop <br>
 Terminate <br>
 Termination protection <br>
