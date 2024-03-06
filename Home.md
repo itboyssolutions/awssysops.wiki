@@ -1,9 +1,9 @@
 Welcome to the IT boys. 
 
-Creating Ec2 Instance on AWS
-How to login with and without Key
-Create a text file on the host.
-How to change instance type
-Verify.
+1. Creating Ec2 Instance on AWS
+2. How to login with and without Key
+3. Create a text file on the host.
+4. How to change instance type
+5. verify.
 
 
