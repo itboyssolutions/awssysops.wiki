@@ -28,4 +28,5 @@ When you want control over the placement of your Ec2 instance on hardware of AWS
              * Using metadata, can get partition information.  
 
 Show Demo on UI
-Next blog - [Shutdown behaviour](https://github.com/itboyssolutions/awssysops/wiki/Shutdown-Behaviour)
+
+Next blog -(https://github.com/itboyssolutions/awssysops/wiki/Shutdown-Behaviour)
